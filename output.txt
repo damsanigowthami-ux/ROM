@@ -1,0 +1,6 @@
+Time=0   Address=0   Data=11
+Time=10  Address=1   Data=22
+Time=20  Address=2   Data=33
+Time=30  Address=5   Data=66
+Time=40  Address=10  Data=BB
+Time=50  Address=15  Data=00
